@@ -1,0 +1,38 @@
+fenotipo,n,N,pct,li,ls
+Cardiopatias congênitas (Q20-Q28),3,11,27.273,9.746,56.565
+Fenda labial/palatal (Q35-Q37),3,11,27.273,9.746,56.565
+Comunicação interventricular (Q21.0),3,11,27.273,9.746,56.565
+Comunicação interatrial (Q21.1),3,11,27.273,9.746,56.565
+Malformações urinárias (Q60-Q64),2,11,18.182,5.137,47.698
+Malformações do SNC (Q00-Q07),0,11,0,-0,25.883
+Malformações de olho/face/pescoço (Q10-Q18),0,11,0,-0,25.883
+Malformações respiratórias (Q30-Q34),0,11,0,-0,25.883
+Malformações digestivas (Q38-Q45),0,11,0,-0,25.883
+Malformações genitais (Q50-Q56),0,11,0,-0,25.883
+Malformações osteomusculares (Q65-Q79),0,11,0,-0,25.883
+Malformações de pele/anexos (Q80-Q84),0,11,0,-0,25.883
+Síndromes/malformações múltiplas (Q85-Q89),0,11,0,-0,25.883
+Outras anomalias cromossômicas (Q90-Q99),0,11,0,-0,25.883
+Defeito septo atrioventricular (Q21.2),0,11,0,-0,25.883
+Tetralogia de Fallot (Q21.3),0,11,0,-0,25.883
+Transposição das grandes artérias (Q20.3),0,11,0,-0,25.883
+Tronco arterial comum (Q20.0),0,11,0,-0,25.883
+Pulmão único (Q33.3),0,11,0,-0,25.883
+Holoprosencefalia (Q04.2),0,11,0,-0,25.883
+Espinha bífida (Q05),0,11,0,-0,25.883
+Fenda palatina (Q35),0,11,0,-0,25.883
+Fenda labial (Q36),0,11,0,-0,25.883
+Polidactilia (Q69),0,11,0,-0,25.883
+Sindactilia (Q70),0,11,0,-0,25.883
+Hérnia diafragmática (Q79.0),0,11,0,-0,25.883
+Onfalocele (Q79.2),0,11,0,-0,25.883
+Gastrosquise (Q79.3),0,11,0,-0,25.883
+Agenesia renal (Q60.0-Q60.2),0,11,0,-0,25.883
+Rim policístico (Q61),0,11,0,-0,25.883
+Hidronefrose (Q62.0),0,11,0,-0,25.883
+Hipospadia (Q54),0,11,0,-0,25.883
+Pé torto congênito (Q66.0),0,11,0,-0,25.883
+Luxação congênita do quadril (Q65),0,11,0,-0,25.883
+Acondroplasia (Q77.4),0,11,0,-0,25.883
+Osteogênese imperfeita (Q78.0),0,11,0,-0,25.883
+Síndrome de Potter (Q60.6),0,11,0,-0,25.883

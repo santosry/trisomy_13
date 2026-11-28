@@ -1,0 +1,4 @@
+Warning message:
+In prettyNum(.Internal(format(x, trim, digits, nsmall, width, 3L,  :
+  'big.mark' and 'decimal.mark' are both '.', which could be confusing
+Relatorio gerado: outputs/RELATORIO.md

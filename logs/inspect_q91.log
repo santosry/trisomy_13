@@ -1,0 +1,36 @@
+SIM rows: 21205 
+cause cols: LINHAA, LINHAB, LINHAC, LINHAD, LINHAII, CAUSABAS, CAUSABAS_O 
+SIM 2010 ES Q91 any cause: 6  underlying: 6 
+       DTOBITO IDADE SEXO CAUSABAS LINHAA LINHAB LINHAC     LINHAD    LINHAII
+7592  26052010   213    2     Q913  *P290  *Q249   <NA>      *Q913      *Q391
+7608  12072010   105    2     Q917  *P219  *P280  *Q620      *Q917       <NA>
+7987  21072010   224    2     Q917  *Q249  *Q917   <NA>       <NA>       <NA>
+10217 26102010   310    2     Q917  *J960  *J690  *R568      *Q917       <NA>
+11816 29042010   301    2     Q913  *A419  *B49X  *P073 *Q913*Q249       <NA>
+14293 12092010   401    1     Q917  *A419  *J159   <NA>      *Q917 *Q205*Q211
+      ASSISTMED CIRURGIA PESO GESTACAO PARTO IDADEMAE
+7592          1        2 1450        4     2       39
+7608          1        2 3888        5     2       35
+7987          1        9 2760        5     1       23
+10217         1        2 2930        5     2       31
+11816         1        9 <NA>     <NA>  <NA>     <NA>
+14293         1        2 <NA>     <NA>  <NA>     <NA>
+
+SIH rows: 25860 
+diag cols: DIAG_PRINC, DIAG_SECUN, DIAGSEC1, DIAGSEC2, DIAGSEC3, DIAGSEC4, DIAGSEC5, DIAGSEC6, DIAGSEC7, DIAGSEC8, DIAGSEC9 
+SIH 2025-01 ES Q91 any diag: 4  primary: 3 
+     DIAG_PRINC DIAG_SECUN DIAGSEC1 DIAGSEC2 DIAGSEC3 DIAGSEC4 DIAGSEC5
+4747       Q912       0000     <NA>     <NA>     <NA>     <NA>     <NA>
+4748       Q912       0000     <NA>     <NA>     <NA>     <NA>     <NA>
+4749       Q912       0000     <NA>     <NA>     <NA>     <NA>     <NA>
+5622       K210       0000     Q913     <NA>     <NA>     <NA>     <NA>
+     DIAGSEC6 DIAGSEC7 DIAGSEC8 DIAGSEC9 IDADE COD_IDADE SEXO MORTE QT_DIARIAS
+4747     <NA>     <NA>     <NA>     <NA>     1         4    1     0         15
+4748     <NA>     <NA>     <NA>     <NA>     1         4    1     0          1
+4749     <NA>     <NA>     <NA>     <NA>     1         4    1     0          1
+5622     <NA>     <NA>     <NA>     <NA>     4         3    1     0         27
+     VAL_TOT   PROC_REA UTI_MES_TO MARCA_UTI
+4747  516.05 0303110023          0        00
+4748  8745.7 0303110023         14        78
+4749 8723.66 0303110023         14        78
+5622 1211.83 0415010012          0        00

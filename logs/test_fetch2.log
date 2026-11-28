@@ -1,0 +1,13 @@
+Error in fetch_datasus(year_start = 2010, year_end = 2010, uf = "ES",  : 
+  Unknown variable names: SEMAGESTAC and TPMORTEOCO.
+SIH 2025-01 rows: cols: 
+NULL
+Warning message:
+Some DataSUS directories could not be listed.
+✖ ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/: Could not
+  resolve hostname [ftp.datasus.gov.br]: Could not resolve host:
+  ftp.datasus.gov.br
+✖ ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/199201_200712/Dados/: Could
+  not resolve hostname [ftp.datasus.gov.br]: Could not resolve host:
+  ftp.datasus.gov.br 
+DONE

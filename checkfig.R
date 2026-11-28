@@ -1,0 +1,5 @@
+source("R/05_figures_cellpress.R")
+cat("dfA rows", nrow(dfA), "any NA", anyNA(dfA), "\n")
+cat("dfB rows", nrow(dfB), "any NA", anyNA(dfB), "\n"); print(dfB)
+cat("dfD rows", nrow(dfD), "any NA", anyNA(dfD), "\n"); print(dfD)
+cat("mae n", nrow(mae), "range", range(mae$idade_mae), "\n")

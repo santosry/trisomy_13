@@ -1,0 +1,29 @@
+                                    fenotipo   n   N        pct
+           Cardiopatias congênitas (Q20-Q28) 140 378 37.0370370
+  Síndromes/malformações múltiplas (Q85-Q89)  52 378 13.7566138
+               Malformações do SNC (Q00-Q07)  48 378 12.6984127
+                         Prematuridade (P07)  39 378 10.3174603
+            Insuficiência respiratória (J96)  34 378  8.9947090
+                                 Sepse (A41)  33 378  8.7301587
+                        Sepse neonatal (P36)  24 378  6.3492063
+      Malformações osteomusculares (Q65-Q79)  19 378  5.0264550
+                         Pneumonia (J12-J18)  15 378  3.9682540
+              Fenda labial/palatal (Q35-Q37)  12 378  3.1746032
+                                Choque (R57)  11 378  2.9100529
+            Malformações urinárias (Q60-Q64)  10 378  2.6455026
+    Outras anomalias cromossômicas (Q90-Q99)   9 378  2.3809524
+           Malformações digestivas (Q38-Q45)   6 378  1.5873016
+        Desconforto respiratório do RN (P22)   6 378  1.5873016
+        Malformações respiratórias (Q30-Q34)   5 378  1.3227513
+                       Parada cardíaca (I46)   5 378  1.3227513
+             Insuficiência renal aguda (N17)   4 378  1.0582011
+               Enterocolite necrosante (P77)   3 378  0.7936508
+ Malformações de olho/face/pescoço (Q10-Q18)   2 378  0.5291005
+     Baixo peso para idade gestacional (P05)   2 378  0.5291005
+             Malformações genitais (Q50-Q56)   1 378  0.2645503
+                    Icterícia neonatal (P59)   1 378  0.2645503
+       Malformações de pele/anexos (Q80-Q84)   0 378  0.0000000
+              Taquipneia transitória (P22.1)   0 378  0.0000000
+           Hemorragia intraventricular (P52)   0 378  0.0000000
+Sepse qualquer: 57 
+Cardiopatia + SNC overlap: 28 

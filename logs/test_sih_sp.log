@@ -1,0 +1,9 @@
+SIH SP 2025-01 rows: 238144 cols: 69  elapsed_min: 1.01 
+           used  (Mb) gc trigger  (Mb) max used  (Mb)
+Ncells  1058507  56.6    1939991 103.7  1939991 103.7
+Vcells 18669725 142.5   63648603 485.7 51547373 393.3
+Q91 rows: 16 
+
+Q913 Q917 
+   2    1 
+DONE
